@@ -1,0 +1,75 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+*.iws
+*.ipr
+
+# Gradle
+.gradle/
+build/
+*.gradle
+
+# Selenium et Drivers
+drivers/
+webdrivermanager/
+*.exe
+*.sh
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Screenshots et rapports
+screenshots/
+target/cucumber-reports/
+test-results/
+
+# Fichiers temporaires
+*.tmp
+temp/
+.tmp/
+
+# Configuration locale
+config.local.properties
+local.properties
+
+# Artifacts
+*.jar
+*.war
+*.rar
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jenkins
+.jenkins/
+workspace/
+
+# SonarQube
+.sonarqube/
+
+# Backups
+*.bak
+*.backup
